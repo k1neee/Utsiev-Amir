@@ -1,3 +1,5 @@
+package app;
+
 import Animals.Animal;
 import Animals.Dog;
 import Animals.Cat;
@@ -11,7 +13,7 @@ public class Main {
             new Cat("Луна")
         };
 
-        for (Animal animal : animals) {
+        for (Animal \animal : animals) {
             animal.printInfo();
             animal.makeSound();
 
