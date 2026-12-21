@@ -13,7 +13,7 @@ public class Main {
             new Cat("Луна")
         };
 
-        for (Animal \animal : animals) {
+        for (Animal animal : animals) {
             animal.printInfo();
             animal.makeSound();
 
