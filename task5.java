@@ -7,7 +7,7 @@ public class task5 {
         Scanner scanner = new Scanner(System.in);
         String line = scanner.hasNextLine() ? scanner.nextLine() : "";
 
-        Pattern pattern = Pattern.compile("[A-Za-z]+");
+        Pattern pattern = Pattern.compile("\\p{L}+");
         Matcher matcher = pattern.matcher(line);
 
         int count = 0;
