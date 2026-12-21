@@ -1,8 +1,7 @@
 public class task2 {
 	public static void main(String[] args){
-		String word = args[0];
-		char c1 = word.charAt(0);
-		if (c1 == 'A' || c1 == 'a'){
+		String word = (args.length == 0 ? "" : args[0]);
+		if (word.startsWith("A") || word.startsWith("a")){
 			System.out.println("Все верно");
 
 		}else {
