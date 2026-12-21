@@ -12,7 +12,7 @@ public class task14 {
 	public static int sumNumber(int a) { 
 		int sum = 0;
 		while (a != 0){
-			int digit = a % 10;
+			int digit = Math.abs(a % 10);
 			sum += digit;
 			a /= 10;
 		}

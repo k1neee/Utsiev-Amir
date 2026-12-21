@@ -13,9 +13,9 @@ public class task23 {
         System.out.println(nod( a, b));
     }
 
-    public static int nod(int a, int b) {
+    public static long nod(long a, long b) {
         if (b == 0) {
-            return a;
+            return Math.abs(a);
         }
         return nod(b, a % b);
     }

@@ -5,12 +5,16 @@ public class task24 {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Введите число");
         int a = scanner.nextInt();
+        if (a < 0) {
+            System.out.println("Введите неотрицательное число");
+            return;
+        }
 
         task(a);
     }
 
     public static void task(int a) {
-        if (a == 0) {
+        if (a <= 0) {
             return;
         }
 

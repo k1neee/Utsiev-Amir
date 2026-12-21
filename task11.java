@@ -10,14 +10,23 @@ public class task11 {
         System.out.println("Введите степень");
         int exponent = scanner.nextInt();
 
-        System.out.println(task(base, exponent));
+        if (exponent < 0) {
+            System.out.println("Введите неотрицательную целую степень");
+            return;
+        }
+        try {
+            System.out.println(task(base, exponent));
+        } catch (ArithmeticException e) {
+            System.out.println("Результат не помещается в long");
+        }
     }
 
-    public static int task(int base, int exponent) {
-        int res = 1;
+    public static long task(int base, int exponent) {
+        if (exponent < 0) throw new IllegalArgumentException("Отрицательная степень");
+        long res = 1;
 
         for (int i = 0; i < exponent; i++) {
-            res = res * base;
+            res = Math.multiplyExact(res, base);
         }
 
         return res;

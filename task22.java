@@ -5,14 +5,18 @@ public class task22 {
 		Scanner scanner = new Scanner (System.in);
 		System.out.println("Введите число ");
 		int a = scanner.nextInt();
+		if (a < 0) {
+		    System.out.println("Введите неотрицательное число");
+		    return;
+		}
 		System.out.println(sum(a));
 	}
 
-	public static int sum( int a ){
-		if (a == 1) {
-			return 1;
-		}
-		return a + sum(a-1);
+	public static long sum(int a) {
+		if (a <= 0) return 0;
+		long half = a / 2;
+		long evenSum = 2 * sum((int) half) + half * half;
+		return a % 2 == 0 ? evenSum : evenSum + a;
 
 	}
 }
