@@ -1,63 +1,31 @@
-    public class Main {
-        public static void main(String[] args){
-            /* 1 задача
-            int n = Integer.parseInt(args[0]);
-            if (n%2==0){
-                System.out.println("Четное");
+import java.util.Scanner;
 
-            } else {
-                System.out.println("Не четное");
-
+public class Main {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        System.out.println("Выберите задачу: 1 — чётность, 2 — знак, 3 — билет, 4 — максимум, 5 — сумма");
+        switch (in.nextInt()) {
+            case 1 -> System.out.println(in.nextInt() % 2 == 0 ? "Чётное" : "Нечётное");
+            case 2 -> {
+                int x = in.nextInt();
+                System.out.println(x == 0 ? "Ноль" : x < 0 ? "Отрицательное" : "Положительное");
             }
-            */
-
-            /* 2 задача
-            int n = Integer.parseInt(args[0]);
-            if (n > 0){
-                System.out.println("Положительное");
-
-            }else if (n < 0){
-                System.out.println("Отрицательное");
-
-            } else {
-                System.out.println("Равно нулю");
+            case 3 -> {
+                System.out.println("Введите возраст и наличие паспорта (true/false)");
+                int age = in.nextInt();
+                boolean hasPassport = in.nextBoolean();
+                System.out.println(age >= 18 && hasPassport ? "Одобрено" : "Отказано");
             }
-            */
-
-            /* 3 задача
-            int age = Integer.parseInt(args[0]);
-            boolean Passport = Boolean.parseBoolean(args[1]);
-
-            if (age >= 18 && Passport==true){
-                System.out.println("Одобрено");
-
-            }else {
-                System.out.println("Не одобрено");
-
+            case 4 -> {
+                int largest = in.nextInt();
+                for (int i = 0; i < 2; i++) largest = Math.max(largest, in.nextInt());
+                System.out.println(largest);
             }
-            */
-
-            /* 4 задача
-            int a = Integer.parseInt(args[0]);
-            int b = Integer.parseInt(args[1]);
-            int c = Integer.parseInt(args[2]);
-            int[] numbers = {a, b, c};
-
-            int max = numbers[0];
-
-            for (int i = 1; i < numbers.length; i++) {
-                if (numbers[i] > max) {
-                    max = numbers[i];
-                }
+            case 5 -> {
+                long n = in.nextInt();
+                System.out.println(n > 0 ? n * (n + 1) / 2 : 0);
             }
-
-            System.out.println("Максимальное число: " + max);
-            */
-
-            /* 5 задача
-            int n = Integer.parseInt(args[0]);
-            int sum = n * (n + 1) / 2;
-            System.out.println(sum);
-            */
+            default -> System.out.println("Номер задачи от 1 до 5");
         }
     }
+}
