@@ -6,7 +6,7 @@ public class Animal {
 
 	public Animal(String name, int energy) {
 		this.name = name;
-		this.energy = energy;
+		this.energy = Math.min(100, Math.max(energy, 0));
 	}
 
 	public Animal(String name) {
