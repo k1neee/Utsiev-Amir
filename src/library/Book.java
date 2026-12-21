@@ -1,5 +1,18 @@
 package library;
 
+// Что проверяем | Внутри Book | Внутри LibraryDesk | Внутри Main
+// Чтение поля author (public) | Да | Да | Да
+// Чтение поля title (private) | Да | Нет | Нет
+// Чтение поля inventoryNumber (без модификатора) | Да | Да | Нет
+// Чтение поля shelf (protected) | Да | Да | Нет
+// Вызов printInfo() (public) | Да | Да | Да
+// Вызов canBorrow() (private) | Да | Нет | Нет
+// Вызов assignInventoryNumber(...) (без модификатора) | Да | Да | Нет
+// Вызов moveToShelf(...) (protected) | Да | Да | Нет
+// new Book("Название", "Автор") (public) | Да | Да | Да
+// new Book("Название", "Автор", "B-010") (без модификатора) | Да | Да | Нет
+// new Book("Название") (protected) | Да | Да | Нет
+// new Book() (private) | Да | Нет | Нет
 public class Book {
     private String title;
     public String author;
