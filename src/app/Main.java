@@ -42,7 +42,7 @@ public class Main {
         System.out.println("Выдача через sameBook: " + sameBook.borrow());
         System.out.println("Выдача через first: " + first.borrow());
 
-        System.out.println("\\nСоздано объектов в конце: " + Book.getCreatedCount());
+        System.out.println("\nСоздано объектов в конце: " + Book.getCreatedCount());
 
         // Отдельные эксперименты запускаются независимо от основного сценария:
         // Book.checkAccessInside();
